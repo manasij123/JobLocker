@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JOBLOCKER — Job Application & Exam Date Notifier
 
-## Getting Started
+A personal web application for tracking job applications organized by date, storing official notification PDFs and optional portal credentials, and proactively notifying you about scheduled exam dates directly below each entry.
 
-First, run the development server:
+## Features
+
+1. **Application Entry & PDF Upload**
+   - Enter the **Job Title / Post Name**, **Application Date**, and upload the **Official Notification PDF**.
+   - Optional fields for **Login ID / Registration Number**, **Password** (with show/hide & one-click copy), and **Recruitment Portal Website URL**.
+2. **Organized by Date**
+   - All saved job applications are automatically grouped and sorted by application date (newest first).
+3. **Proactive AI & Website Exam Date Scanning**
+   - **Automatic PDF Scanning**: Immediately extracts scheduled or tentative exam dates from the uploaded notification PDF (supports both built-in PDF text/date parsing and multimodal Gemini AI via optional `GEMINI_API_KEY` in `.env.local`).
+   - **Recruitment Website Scanning**: Scans the provided official portal URL for published exam schedule notices.
+4. **Dedicated Notification Section Below Every Entry**
+   - Directly beneath each job card, a dedicated **Notification Section** displays the scheduled exam date, a live day countdown badge, the source (`AI PDF Analysis`, `PDF Auto-Scanner`, `Portal Website Scan`, or `Scheduled Alert`), and buttons to trigger an on-demand **AI / Web Scan** or set/update the exam date.
+
+## Running Locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open http://localhost:3000 in your browser.
