@@ -45,7 +45,7 @@ export type DegreeType =
   | "DIPLOMA"
   | "ITI";
 
-export const DEGREE_ORDER: DegreeType[] = [
+const DEGREE_ORDER: DegreeType[] = [
   "BTECH_BE",
   "MTECH_ME",
   "BA",
@@ -60,7 +60,7 @@ export const DEGREE_ORDER: DegreeType[] = [
   "ITI",
 ];
 
-export const DEGREE_LABELS: Record<DegreeType, string> = {
+const DEGREE_LABELS: Record<DegreeType, string> = {
   BTECH_BE: "B.Tech / B.E.",
   MTECH_ME: "M.Tech / M.E.",
   BA: "B.A.",
